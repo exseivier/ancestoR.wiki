@@ -3,5 +3,5 @@
 ## This package is intended to solve basic questions about the last common ancestor.
 ## The following are the main functions of this package:
 
-* getLists
-* Next function()
+* [getLists](https://github.com/exseivier/ancestoR/wiki/getLists)
+* [Next](https://github.com/exseivier/ancestoR/wiki/Next)
